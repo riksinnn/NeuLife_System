@@ -88,7 +88,9 @@ DB_PASSWORD=
 ### **6. Run migrations + seeders**
 
 ```sh
-php artisan migrate --seed
+php artisan migrate:fresh 
+php artisan db:seed --class=UsersSeeder
+php artisan db:seed --class=ProductSeeder
 ```
 
 ### **7. Build assets**
